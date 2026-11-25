@@ -1,0 +1,1038 @@
+{
+  "status": "BATCH_BLOCKED",
+  "stage": "media_or_rank_math",
+  "drafts": {
+    "ready": true,
+    "manifest_sha256": "b1b10c26aeb904351d66d8b210bcea214b47658e9a9ab78162fe6951268cd20a",
+    "post_codes": [
+      "POST-004",
+      "POST-005",
+      "POST-006",
+      "POST-007",
+      "POST-008",
+      "POST-009",
+      "POST-010",
+      "POST-011"
+    ],
+    "items": [
+      {
+        "post_code": "POST-004",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21162,
+              "status": "draft",
+              "slug": "nuoc-giat-fuwa",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+            }
+          ]
+        },
+        "post_id": 21162,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-005",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21163,
+              "status": "draft",
+              "slug": "fuwa3e-co-tot-khong",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+            }
+          ]
+        },
+        "post_id": 21163,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-006",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21164,
+              "status": "draft",
+              "slug": "fuwa3e-khac-gi",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+            }
+          ]
+        },
+        "post_id": 21164,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-007",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21165,
+              "status": "draft",
+              "slug": "mua-fuwa3e-o-dau",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+            }
+          ]
+        },
+        "post_id": 21165,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-008",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21166,
+              "status": "draft",
+              "slug": "gia-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+            }
+          ]
+        },
+        "post_id": 21166,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-009",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Mô Hình Kinh Tế Tuần Hoàn",
+            "id": 678,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21167,
+              "status": "draft",
+              "slug": "tram-refill-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+            }
+          ]
+        },
+        "post_id": 21167,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-010",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Chứng Nhận An Toàn",
+            "id": 680,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21168,
+              "status": "draft",
+              "slug": "chung-nhan-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+            }
+          ]
+        },
+        "post_id": 21168,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      },
+      {
+        "post_code": "POST-011",
+        "status": "DRAFT_ALREADY_VERIFIED",
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Chứng Nhận An Toàn",
+            "id": 680,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21169,
+              "status": "draft",
+              "slug": "fuwa3e-thuan-chay",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+            }
+          ]
+        },
+        "post_id": 21169,
+        "verification": {
+          "post_id": true,
+          "post_type": true,
+          "status": true,
+          "slug": true,
+          "title": true,
+          "category": true,
+          "post_code_binding": true,
+          "content": true
+        }
+      }
+    ],
+    "status": "BATCH_DRAFTS_VERIFIED",
+    "write_executed": false,
+    "draft_request_count": 0,
+    "results": [
+      {
+        "post_code": "POST-004",
+        "focus_keyword": "nước giặt fuwa",
+        "category": "Sản Phẩm Tẩy Rửa",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-004\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-004\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-004\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-004\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-004\\run-2026-11-09-batch-v1\\images\\post-004-10-b2c-context.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 61064,
+              "placement": "Sapo",
+              "alt": "Gia đình cầm sản phẩm FUWA3E trong không gian bếp",
+              "caption": "Tài sản thương hiệu FUWA3E; hình minh họa bối cảnh sử dụng, không phải kết quả thử nghiệm nước giặt.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21162,
+              "status": "draft",
+              "slug": "nuoc-giat-fuwa",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21162,
+        "existing": {
+          "id": 21162,
+          "status": "draft",
+          "slug": "nuoc-giat-fuwa",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21162,
+            "status": "draft",
+            "slug": "nuoc-giat-fuwa",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            681
+          ],
+          "content_raw_length": 17705
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-005",
+        "focus_keyword": "fuwa3e có tốt không",
+        "category": "Sản Phẩm Tẩy Rửa",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-005\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-005\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-005\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-005\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-005\\run-2026-11-09-batch-v1\\images\\post-005-04-hanh-trinh.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 82416,
+              "placement": "Sapo",
+              "alt": "Hình ảnh hoạt động thương hiệu FUWA3E từ kho tài sản dự án",
+              "caption": "Tài sản thương hiệu FUWA3E; ảnh dùng minh họa thương hiệu, không phải phản hồi khách hàng.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21163,
+              "status": "draft",
+              "slug": "fuwa3e-co-tot-khong",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21163,
+        "existing": {
+          "id": 21163,
+          "status": "draft",
+          "slug": "fuwa3e-co-tot-khong",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21163,
+            "status": "draft",
+            "slug": "fuwa3e-co-tot-khong",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            681
+          ],
+          "content_raw_length": 17234
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-006",
+        "focus_keyword": "fuwa3e khác gì",
+        "category": "Sản Phẩm Tẩy Rửa",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-006\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-006\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-006\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-006\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-006\\run-2026-11-09-batch-v1\\images\\post-006-02-nguyen-lieu.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 99726,
+              "placement": "Sapo",
+              "alt": "Nguyên liệu và bối cảnh sản xuất FUWA3E từ kho tài sản dự án",
+              "caption": "Tài sản thương hiệu FUWA3E; ảnh minh họa nguyên liệu, không phải so sánh thử nghiệm với sản phẩm khác.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21164,
+              "status": "draft",
+              "slug": "fuwa3e-khac-gi",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21164,
+        "existing": {
+          "id": 21164,
+          "status": "draft",
+          "slug": "fuwa3e-khac-gi",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21164,
+            "status": "draft",
+            "slug": "fuwa3e-khac-gi",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            681
+          ],
+          "content_raw_length": 17104
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-007",
+        "focus_keyword": "mua fuwa3e ở đâu",
+        "category": "Sản Phẩm Tẩy Rửa",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-007\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-007\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-007\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-007\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-007\\run-2026-11-09-batch-v1\\images\\post-007-10-b2c-context.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 61064,
+              "placement": "Sapo",
+              "alt": "Gia đình cầm sản phẩm FUWA3E trong không gian bếp",
+              "caption": "Tài sản thương hiệu FUWA3E; ảnh minh họa sản phẩm thương hiệu, không xác nhận một điểm bán cụ thể.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21165,
+              "status": "draft",
+              "slug": "mua-fuwa3e-o-dau",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21165,
+        "existing": {
+          "id": 21165,
+          "status": "draft",
+          "slug": "mua-fuwa3e-o-dau",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21165,
+            "status": "draft",
+            "slug": "mua-fuwa3e-o-dau",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            681
+          ],
+          "content_raw_length": 17136
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-008",
+        "focus_keyword": "giá fuwa3e",
+        "category": "Sản Phẩm Tẩy Rửa",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-008\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-008\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-008\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-008\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-008\\run-2026-11-09-batch-v1\\images\\post-008-10-b2c-context.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 61064,
+              "placement": "Sapo",
+              "alt": "Gia đình cầm các sản phẩm FUWA3E trong không gian bếp",
+              "caption": "Tài sản thương hiệu FUWA3E; hình catalog bối cảnh, không phải bảng giá hoặc banner khuyến mãi.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Sản Phẩm Tẩy Rửa",
+            "id": 681,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21166,
+              "status": "draft",
+              "slug": "gia-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21166,
+        "existing": {
+          "id": 21166,
+          "status": "draft",
+          "slug": "gia-fuwa3e",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21166,
+            "status": "draft",
+            "slug": "gia-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            681
+          ],
+          "content_raw_length": 16754
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-009",
+        "focus_keyword": "trạm refill fuwa3e",
+        "category": "Mô Hình Kinh Tế Tuần Hoàn",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-009\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-009\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-009\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-009\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-009\\run-2026-11-09-batch-v1\\images\\post-009-06-refill.webp",
+              "mime_type": "image/webp",
+              "width": 1000,
+              "height": 1000,
+              "bytes": 61910,
+              "placement": "Sapo",
+              "alt": "Nhân viên đong đầy sản phẩm vào chai tại trạm refill FUWA3E",
+              "caption": "Tài sản thương hiệu FUWA3E; minh họa quy trình đong đầy tại trạm refill.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Mô Hình Kinh Tế Tuần Hoàn",
+            "id": 678,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21167,
+              "status": "draft",
+              "slug": "tram-refill-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21167,
+        "existing": {
+          "id": 21167,
+          "status": "draft",
+          "slug": "tram-refill-fuwa3e",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21167,
+            "status": "draft",
+            "slug": "tram-refill-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            678
+          ],
+          "content_raw_length": 17075
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-010",
+        "focus_keyword": "chứng nhận fuwa3e",
+        "category": "Chứng Nhận An Toàn",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-010\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-010\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-010\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-010\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-010\\run-2026-11-09-batch-v1\\images\\post-010-proof-iso.webp",
+              "mime_type": "image/webp",
+              "width": 432,
+              "height": 432,
+              "bytes": 36960,
+              "placement": "Sapo",
+              "alt": "Tài liệu chứng nhận ISO của FUWA Biotech từ kho tài sản dự án",
+              "caption": "Tài sản chứng minh do dự án cung cấp; cần đọc tên tổ chức cấp, phạm vi và thời hạn trên tài liệu gốc.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Chứng Nhận An Toàn",
+            "id": 680,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21168,
+              "status": "draft",
+              "slug": "chung-nhan-fuwa3e",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21168,
+        "existing": {
+          "id": 21168,
+          "status": "draft",
+          "slug": "chung-nhan-fuwa3e",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21168,
+            "status": "draft",
+            "slug": "chung-nhan-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            680
+          ],
+          "content_raw_length": 17082
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      },
+      {
+        "post_code": "POST-011",
+        "focus_keyword": "fuwa3e thuần chay",
+        "category": "Chứng Nhận An Toàn",
+        "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-011\\run-2026-11-09-batch-v1\\DRAFT.md",
+        "media_plan": {
+          "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-011\\run-2026-11-09-batch-v1",
+          "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-011\\run-2026-11-09-batch-v1\\IMAGE_BRIEF.md",
+          "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-011\\run-2026-11-09-batch-v1\\IMAGE_MANIFEST.md",
+          "assets": [
+            {
+              "path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-011\\run-2026-11-09-batch-v1\\images\\post-011-proof-vegan.webp",
+              "mime_type": "image/webp",
+              "width": 475,
+              "height": 475,
+              "bytes": 8442,
+              "placement": "Sapo",
+              "alt": "Tài liệu chứng nhận Vegan của FUWA Biotech từ kho tài sản dự án",
+              "caption": "Tài sản chứng minh do dự án cung cấp; chứng nhận cần được đọc theo phạm vi và thời hạn trên tài liệu gốc.",
+              "source_license": "Tài sản thương hiệu do chủ dự án cung cấp trong Content plant/Asset; được phép dùng cho FUWA3E (xác nhận dự án 2026-11-07).",
+              "status": "READY",
+              "issues": []
+            }
+          ],
+          "status": "READY",
+          "issues": []
+        },
+        "qa_status": "PASS",
+        "write_executed": false,
+        "publish_readiness": "DRAFT_PREVIEW_ONLY",
+        "warnings": [],
+        "preflight": {
+          "authenticated_user": {
+            "id": 10095,
+            "role": [
+              "author"
+            ]
+          },
+          "category": {
+            "name": "Chứng Nhận An Toàn",
+            "id": 680,
+            "resolution": "administrator_supplied_registry",
+            "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+            "wordpress_readback_required": true
+          },
+          "duplicate_candidates": [
+            {
+              "id": 21169,
+              "status": "draft",
+              "slug": "fuwa3e-thuan-chay",
+              "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+            }
+          ]
+        },
+        "status": "DRAFT_EXISTS",
+        "post_id": 21169,
+        "existing": {
+          "id": 21169,
+          "status": "draft",
+          "slug": "fuwa3e-thuan-chay",
+          "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+        },
+        "verification": {
+          "post": {
+            "id": 21169,
+            "status": "draft",
+            "slug": "fuwa3e-thuan-chay",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+          },
+          "identity_checks": {
+            "post_id": true,
+            "post_type": true,
+            "status": true,
+            "slug": true,
+            "title": true,
+            "category": true,
+            "post_code_binding": true,
+            "content": true
+          },
+          "categories": [
+            680
+          ],
+          "content_raw_length": 17201
+        },
+        "rank_math": {
+          "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+        }
+      }
+    ]
+  },
+  "enrichment": {
+    "status": "BATCH_BLOCKED",
+    "write_executed": false,
+    "reason": "403 Client Error: Forbidden for url: https://fuwa.com.vn/wp-json/fuwa3e-agent1/v1/seo-meta/21162"
+  }
+}

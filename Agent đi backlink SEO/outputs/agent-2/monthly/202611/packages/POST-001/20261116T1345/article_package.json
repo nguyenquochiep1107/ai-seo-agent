@@ -1,0 +1,37 @@
+{
+  "instance_id": "2026-11-wp-200:POST-001:006",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-001",
+  "title": "Eco Enzyme Fuwa3E — cách đọc sáu trường thông tin",
+  "body_file": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1345\\body.html",
+  "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+  "anchor": "eco enzyme fuwa3e",
+  "rel": "nofollow",
+  "slug": "eco-enzyme-fuwa3e-cach-oc-sau-truong-thong-tin-006",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-1-04-hanh-trinh-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-2-05-nha-may-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-3-03-nghien-cuu-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-4-10-b2c-context-1.jpg"
+  ],
+  "category_id": 21754687,
+  "category_name": "Eco Enzyme",
+  "featured_media_id": 2492,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "publish",
+  "schedule_at": "2026-11-16T13:45+07:00",
+  "qa_report": {
+    "visible_word_count": 1926,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 8,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "cách đọc sáu trường thông tin",
+    "image_diversity_check": "IMAGE_REUSE_ROTATION; four distinct media in package; Featured rotation checked against recent packages",
+    "category_readback_required": true,
+    "external_write_authorized": true
+  }
+}

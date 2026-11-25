@@ -1,0 +1,25 @@
+{
+  "readbacks": [
+    {
+      "post_id": 2440,
+      "post_code": "POST-011",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2440",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2440",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-thuan-chay-doc-nhan-tai-lieu-xac-minh/",
+      "slug": "fuwa3e-thuan-chay-doc-nhan-tai-lieu-xac-minh",
+      "publish_at": null,
+      "scheduled_at": "2026-11-29T16:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-thuan-chay/",
+      "anchor": "fuwa3e thuần chay",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Hiểu đúng FUWA3E thuần chay: cách đọc nhãn và tài liệu xác minh",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-29T16:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-29T16:45:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

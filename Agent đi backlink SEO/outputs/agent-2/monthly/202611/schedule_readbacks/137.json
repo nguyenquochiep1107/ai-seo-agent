@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-008:146",
+      "post_id": 2814,
+      "post_code": "POST-008",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2814",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2814",
+      "backlink": "https://fuwabiotech.wordpress.com/gia-fuwa3e-moi-truong-va-vong-oi-su-dung-146/",
+      "slug": "gia-fuwa3e-moi-truong-va-vong-oi-su-dung-146",
+      "publish_at": null,
+      "scheduled_at": "2026-11-26T19:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/gia-fuwa3e/",
+      "anchor": "giá fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Giá Fuwa3E — môi trường và vòng đời sử dụng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-26T19:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:21:40+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

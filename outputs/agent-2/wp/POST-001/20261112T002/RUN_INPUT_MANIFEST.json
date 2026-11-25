@@ -1,0 +1,12 @@
+{
+  "run_id": "20261112T002",
+  "post_id_in_plan": "POST-001",
+  "content_plan_keyword": "eco enzyme fuwa3e",
+  "site_id": 256101379,
+  "site_url": "https://fuwabiotech.wordpress.com",
+  "oauth_verify_read": "PASS",
+  "publisher_opt_in": "one draft maximum, POST-001 only",
+  "write_status_allowlist": ["draft"],
+  "publish_allowed": false,
+  "secrets_included": false
+}

@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-010:178",
+      "post_id": 2874,
+      "post_code": "POST-010",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2874",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2874",
+      "backlink": "https://fuwabiotech.wordpress.com/chung-nhan-fuwa3e-khi-oi-san-pham-lam-sach-178/",
+      "slug": "chung-nhan-fuwa3e-khi-oi-san-pham-lam-sach-178",
+      "publish_at": null,
+      "scheduled_at": "2026-11-29T13:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+      "anchor": "chứng nhận fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Chứng Nhận Fuwa3E — khi đổi sản phẩm làm sạch",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-29T13:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:27:44+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

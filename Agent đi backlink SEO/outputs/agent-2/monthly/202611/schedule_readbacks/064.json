@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:069",
+      "post_id": 2668,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2668",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2668",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-khi-oi-san-pham-lam-sach-069/",
+      "slug": "nuoc-giat-fuwa-khi-oi-san-pham-lam-sach-069",
+      "publish_at": null,
+      "scheduled_at": "2026-11-21T10:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — khi đổi sản phẩm làm sạch",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-21T10:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:06:28+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

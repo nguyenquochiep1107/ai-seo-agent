@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-010:167",
+      "post_id": 2852,
+      "post_code": "POST-010",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2852",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2852",
+      "backlink": "https://fuwabiotech.wordpress.com/chung-nhan-fuwa3e-ban-o-quyet-inh-theo-nhu-cau-167/",
+      "slug": "chung-nhan-fuwa3e-ban-o-quyet-inh-theo-nhu-cau-167",
+      "publish_at": null,
+      "scheduled_at": "2026-11-28T14:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+      "anchor": "chứng nhận fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Chứng Nhận Fuwa3E — bản đồ quyết định theo nhu cầu",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-28T14:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:25:31+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

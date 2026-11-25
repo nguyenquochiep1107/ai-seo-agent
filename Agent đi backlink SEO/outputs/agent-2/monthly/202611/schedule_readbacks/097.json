@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-006:104",
+      "post_id": 2734,
+      "post_code": "POST-006",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2734",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2734",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-khac-gi-cach-oc-thong-tin-thuong-hieu-104/",
+      "slug": "fuwa3e-khac-gi-cach-oc-thong-tin-thuong-hieu-104",
+      "publish_at": null,
+      "scheduled_at": "2026-11-23T17:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+      "anchor": "fuwa3e khác gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Khác Gì — cách đọc thông tin thương hiệu",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-23T17:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:13:10+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

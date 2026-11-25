@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-006:108",
+      "post_id": 2742,
+      "post_code": "POST-006",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2742",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2742",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-khac-gi-xu-ly-tinh-huong-su-dung-108/",
+      "slug": "fuwa3e-khac-gi-xu-ly-tinh-huong-su-dung-108",
+      "publish_at": null,
+      "scheduled_at": "2026-11-24T10:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+      "anchor": "fuwa3e khác gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Khác Gì — xử lý tình huống sử dụng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-24T10:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:14:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

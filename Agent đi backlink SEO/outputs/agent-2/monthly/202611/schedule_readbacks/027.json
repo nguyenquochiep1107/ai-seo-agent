@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-002:032",
+      "post_id": 2594,
+      "post_code": "POST-002",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2594",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2594",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-la-gi-giai-ap-cau-hoi-thuong-gap-032/",
+      "slug": "fuwa3e-la-gi-giai-ap-cau-hoi-thuong-gap-032",
+      "publish_at": null,
+      "scheduled_at": "2026-11-18T13:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/",
+      "anchor": "fuwa3e là gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Là Gì — giải đáp câu hỏi thường gặp",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-18T13:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T10:58:49+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

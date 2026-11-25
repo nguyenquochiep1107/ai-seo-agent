@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-005:077",
+      "post_id": 2682,
+      "post_code": "POST-005",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2682",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2682",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-co-tot-khong-ban-o-quyet-inh-theo-nhu-cau-077/",
+      "slug": "fuwa3e-co-tot-khong-ban-o-quyet-inh-theo-nhu-cau-077",
+      "publish_at": null,
+      "scheduled_at": "2026-11-21T16:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-co-tot-khong/",
+      "anchor": "fuwa3e có tốt không",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Có Tốt Không — bản đồ quyết định theo nhu cầu",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-21T16:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:07:56+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

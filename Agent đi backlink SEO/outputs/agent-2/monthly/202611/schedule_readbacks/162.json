@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-010:173",
+      "post_id": 2864,
+      "post_code": "POST-010",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2864",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2864",
+      "backlink": "https://fuwabiotech.wordpress.com/chung-nhan-fuwa3e-huong-dan-cho-nguoi-moi-bat-au-173/",
+      "slug": "chung-nhan-fuwa3e-huong-dan-cho-nguoi-moi-bat-au-173",
+      "publish_at": null,
+      "scheduled_at": "2026-11-28T19:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+      "anchor": "chứng nhận fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Chứng Nhận Fuwa3E — hướng dẫn cho người mới bắt đầu",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-28T19:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:26:44+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

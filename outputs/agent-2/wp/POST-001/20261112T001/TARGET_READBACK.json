@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-12T15:13:30+07:00",
+  "endpoint": "https://fuwa.com.vn/wp-json/wp/v2/posts/21280?_fields=id,date,slug,status,link,title,content,excerpt,categories",
+  "http_status": 200,
+  "id": 21280,
+  "date": "2026-11-09T17:29:05",
+  "slug": "eco-enzyme-fuwa3e-vai-tro-cong-thuc",
+  "status": "publish",
+  "link": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+  "title": "Eco Enzyme FUWA3E: hiểu đúng vai trò trong công thức làm sạch",
+  "categories": [679],
+  "canonical_match": true,
+  "body_saved": false,
+  "secrets_included": false
+}

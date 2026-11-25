@@ -1,0 +1,49 @@
+{
+  "instance_id": "2026-11-wp-200:POST-010:165",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-010",
+  "title": "Đọc chứng nhận FUWA3E: cách kiểm tra phạm vi trước khi kết luận",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261116T0900\\body.html",
+  "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+  "anchor": "chứng nhận fuwa3e",
+  "rel": "nofollow",
+  "slug": "doc-chung-nhan-fuwa3e-kiem-tra-pham-vi",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-01-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-02-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-03-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-04-1.jpg"
+  ],
+  "category_id": 352451177,
+  "category_name": "Chứng Nhận An Toàn",
+  "featured_media_id": 2517,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-28T13:00:00+07:00",
+  "qa_report": {
+    "visible_word_count": 1900,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 12,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Cách đọc tài liệu theo đơn vị, phạm vi, thời hạn và SKU; không lặp bài Agent 1",
+    "image_diversity_check": "PASS; media 2430–2433 mới và không dùng media của POST-005 đến POST-009 hoặc WP Post 2403",
+    "external_write_authorized": true,
+    "media_repair": {
+      "status": "PASS",
+      "source": "local media_prepared derivatives",
+      "derived_ratio": "1:1",
+      "max_bytes": 100000,
+      "uploaded_media_ids": [
+        2517,
+        2518,
+        2519,
+        2520
+      ],
+      "reuse_policy": "IMAGE_REUSE_ROTATION"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "instance_id": "2026-11-wp-200:POST-002:020",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-002",
+  "title": "FUWA3E là gì? Cách đọc thương hiệu, sản phẩm và hướng dẫn",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261116T0900\\body.html",
+  "target_url": "https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/",
+  "anchor": "fuwa3e là gì",
+  "rel": "nofollow",
+  "slug": "fuwa3e-la-gi-cach-doc-thuong-hieu-san-pham",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-01-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-02-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-03-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-04-1.jpg"
+  ],
+  "category_id": 689513066,
+  "category_name": "Tẩy Rửa Sinh Học",
+  "featured_media_id": 2487,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "publish",
+  "schedule_at": "2026-11-17T13:45:00+07:00",
+  "qa_report": {
+    "visible_word_count": 1925,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 13,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Cách phân biệt thương hiệu, sản phẩm, nhu cầu, nguồn và hướng dẫn; không lặp bài Agent 1",
+    "image_diversity_check": "PASS; media 2445–2448 mới và không dùng media của các package gần nhất",
+    "external_write_authorized": true,
+    "media_repair": {
+      "status": "PASS",
+      "source": "local media_prepared derivatives",
+      "derived_ratio": "1:1",
+      "max_bytes": 100000,
+      "uploaded_media_ids": [
+        2487,
+        2488,
+        2489,
+        2490
+      ],
+      "reuse_policy": "IMAGE_REUSE_ROTATION"
+    }
+  }
+}

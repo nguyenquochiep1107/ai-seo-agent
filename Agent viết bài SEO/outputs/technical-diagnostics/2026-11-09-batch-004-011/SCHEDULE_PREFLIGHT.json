@@ -1,0 +1,329 @@
+{
+  "manifest_sha256": "b1b10c26aeb904351d66d8b210bcea214b47658e9a9ab78162fe6951268cd20a",
+  "schedule_time": "09:00",
+  "post_codes": [
+    "POST-004",
+    "POST-005",
+    "POST-006",
+    "POST-007",
+    "POST-008",
+    "POST-009",
+    "POST-010",
+    "POST-011"
+  ],
+  "ready": true,
+  "items": [
+    {
+      "post_code": "POST-004",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21162,
+        "status": "draft",
+        "slug": "nuoc-giat-fuwa",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "nước giặt fuwa",
+        "post_id": 21162,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-004",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21170,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-004",
+        "planned_date": "2026-11-14",
+        "scheduled_at": "2026-11-14T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-005",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21163,
+        "status": "draft",
+        "slug": "fuwa3e-co-tot-khong",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e có tốt không",
+        "post_id": 21163,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-005",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21173,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-005",
+        "planned_date": "2026-11-17",
+        "scheduled_at": "2026-11-17T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-006",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21164,
+        "status": "draft",
+        "slug": "fuwa3e-khac-gi",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e khác gì",
+        "post_id": 21164,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-006",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21176,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-006",
+        "planned_date": "2026-11-19",
+        "scheduled_at": "2026-11-19T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-007",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21165,
+        "status": "draft",
+        "slug": "mua-fuwa3e-o-dau",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "mua fuwa3e ở đâu",
+        "post_id": 21165,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-007",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21179,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-007",
+        "planned_date": "2026-11-21",
+        "scheduled_at": "2026-11-21T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-008",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21166,
+        "status": "draft",
+        "slug": "gia-fuwa3e",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "giá fuwa3e",
+        "post_id": 21166,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-008",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21182,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-008",
+        "planned_date": "2026-11-24",
+        "scheduled_at": "2026-11-24T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-009",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21167,
+        "status": "draft",
+        "slug": "tram-refill-fuwa3e",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "trạm refill fuwa3e",
+        "post_id": 21167,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-009",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21185,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-009",
+        "planned_date": "2026-11-26",
+        "scheduled_at": "2026-11-26T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-010",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21168,
+        "status": "draft",
+        "slug": "chung-nhan-fuwa3e",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "chứng nhận fuwa3e",
+        "post_id": 21168,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-010",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21188,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-010",
+        "planned_date": "2026-11-28",
+        "scheduled_at": "2026-11-28T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-011",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21169,
+        "status": "draft",
+        "slug": "fuwa3e-thuan-chay",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e thuần chay",
+        "post_id": 21169,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-011",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21191,
+        "figure_count": 1
+      },
+      "finalization": {
+        "post_code": "POST-011",
+        "planned_date": "2026-11-30",
+        "scheduled_at": "2026-11-30T09:00:00",
+        "action": "SCHEDULE"
+      }
+    }
+  ]
+}

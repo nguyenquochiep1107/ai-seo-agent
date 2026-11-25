@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-006:093",
+  "post_id": 2415,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2415,
+      "media_id": 2497,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-1-02-nguyen-lieu-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2415,
+      "media_id": 2498,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-2-01-vung-dua-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2415,
+      "media_id": 2499,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-3-07-workshop-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2415,
+      "media_id": 2500,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-4-06-refill-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2415,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "So sánh chất tẩy rửa theo 6 lớp thông tin trước khi đổi sản phẩm",
+    "url": "https://fuwabiotech.wordpress.com/?p=2415",
+    "slug": "so-sanh-chat-tay-rua-6-lop-thong-tin",
+    "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+    "anchor": "fuwa3e khác gì",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      689513066
+    ],
+    "category_names": [
+      "Tẩy Rửa Sinh Học"
+    ],
+    "featured_media_ids": [
+      2497
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-1-02-nguyen-lieu-1.jpg"
+    ],
+    "date": "2026-11-19T10:30:00+07:00",
+    "modified": "2026-11-16T10:31:57+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-006:093",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

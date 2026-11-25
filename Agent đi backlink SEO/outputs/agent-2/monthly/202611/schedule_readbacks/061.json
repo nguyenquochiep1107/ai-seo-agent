@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:066",
+      "post_id": 2662,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2662",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2662",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-mua-online-va-kiem-tra-kenh-066/",
+      "slug": "nuoc-giat-fuwa-mua-online-va-kiem-tra-kenh-066",
+      "publish_at": null,
+      "scheduled_at": "2026-11-20T19:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — mua online và kiểm tra kênh",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-20T19:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:05:52+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

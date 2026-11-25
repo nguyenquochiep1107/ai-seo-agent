@@ -1,0 +1,320 @@
+{
+  "ready": true,
+  "manifest_sha256": "b1b10c26aeb904351d66d8b210bcea214b47658e9a9ab78162fe6951268cd20a",
+  "post_codes": [
+    "POST-004",
+    "POST-005",
+    "POST-006",
+    "POST-007",
+    "POST-008",
+    "POST-009",
+    "POST-010",
+    "POST-011"
+  ],
+  "items": [
+    {
+      "post_code": "POST-004",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21162,
+            "status": "draft",
+            "slug": "nuoc-giat-fuwa",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21162&action=edit"
+          }
+        ]
+      },
+      "post_id": 21162,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-005",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21163,
+            "status": "draft",
+            "slug": "fuwa3e-co-tot-khong",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21163&action=edit"
+          }
+        ]
+      },
+      "post_id": 21163,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-006",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21164,
+            "status": "draft",
+            "slug": "fuwa3e-khac-gi",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21164&action=edit"
+          }
+        ]
+      },
+      "post_id": 21164,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-007",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21165,
+            "status": "draft",
+            "slug": "mua-fuwa3e-o-dau",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21165&action=edit"
+          }
+        ]
+      },
+      "post_id": 21165,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-008",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21166,
+            "status": "draft",
+            "slug": "gia-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21166&action=edit"
+          }
+        ]
+      },
+      "post_id": 21166,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-009",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Mô Hình Kinh Tế Tuần Hoàn",
+          "id": 678,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21167,
+            "status": "draft",
+            "slug": "tram-refill-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21167&action=edit"
+          }
+        ]
+      },
+      "post_id": 21167,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-010",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Chứng Nhận An Toàn",
+          "id": 680,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21168,
+            "status": "draft",
+            "slug": "chung-nhan-fuwa3e",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21168&action=edit"
+          }
+        ]
+      },
+      "post_id": 21168,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    },
+    {
+      "post_code": "POST-011",
+      "status": "DRAFT_ALREADY_VERIFIED",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Chứng Nhận An Toàn",
+          "id": 680,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": [
+          {
+            "id": 21169,
+            "status": "draft",
+            "slug": "fuwa3e-thuan-chay",
+            "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21169&action=edit"
+          }
+        ]
+      },
+      "post_id": 21169,
+      "verification": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-007:125",
+      "post_id": 2774,
+      "post_code": "POST-007",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2774",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2774",
+      "backlink": "https://fuwabiotech.wordpress.com/mua-fuwa3e-o-au-chon-theo-vat-lieu-va-be-mat-125/",
+      "slug": "mua-fuwa3e-o-au-chon-theo-vat-lieu-va-be-mat-125",
+      "publish_at": null,
+      "scheduled_at": "2026-11-25T13:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/mua-fuwa3e-o-dau/",
+      "anchor": "mua fuwa3e ở đâu",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Mua Fuwa3E Ở Đâu — chọn theo vật liệu và bề mặt",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-25T13:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:17:19+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

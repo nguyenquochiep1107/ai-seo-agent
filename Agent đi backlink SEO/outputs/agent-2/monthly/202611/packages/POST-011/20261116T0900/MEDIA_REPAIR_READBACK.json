@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-011:183",
+  "post_id": 2440,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2440,
+      "media_id": 2522,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2440,
+      "media_id": 2523,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2440,
+      "media_id": 2524,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2440,
+      "media_id": 2525,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2440,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Hiểu đúng FUWA3E thuần chay: cách đọc nhãn và tài liệu xác minh",
+    "url": "https://fuwabiotech.wordpress.com/?p=2440",
+    "slug": "fuwa3e-thuan-chay-doc-nhan-tai-lieu-xac-minh",
+    "target_url": "https://fuwa.com.vn/fuwa3e-thuan-chay/",
+    "anchor": "fuwa3e thuần chay",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      352451177
+    ],
+    "category_names": [
+      "Chứng Nhận An Toàn"
+    ],
+    "featured_media_ids": [
+      2522
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-01-1.jpg"
+    ],
+    "date": "2026-11-29T16:45:00+07:00",
+    "modified": "2026-11-16T10:33:20+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-011:183",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-005:075",
+  "post_id": 2410,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2410,
+      "media_id": 2492,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-1-04-hanh-trinh-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2410,
+      "media_id": 2493,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-2-05-nha-may-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2410,
+      "media_id": 2494,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-3-03-nghien-cuu-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2410,
+      "media_id": 2495,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-4-10-b2c-context-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2410,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Đọc nhãn chất tẩy rửa: bộ tiêu chí đánh giá trước khi chọn cho gia đình",
+    "url": "https://fuwabiotech.wordpress.com/?p=2410",
+    "slug": "doc-nhan-chat-tay-rua-bo-tieu-chi-danh-gia",
+    "target_url": "https://fuwa.com.vn/fuwa3e-co-tot-khong/",
+    "anchor": "fuwa3e có tốt không",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      689513066
+    ],
+    "category_names": [
+      "Tẩy Rửa Sinh Học"
+    ],
+    "featured_media_ids": [
+      2492
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-1-04-hanh-trinh-1.jpg"
+    ],
+    "date": "2026-11-17T10:30:00+07:00",
+    "modified": "2026-11-16T10:31:40+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-005:075",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

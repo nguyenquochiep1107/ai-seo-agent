@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-006:097",
+      "post_id": 2720,
+      "post_code": "POST-006",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2720",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2720",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-khac-gi-thu-nghiem-nho-co-iem-dung-097/",
+      "slug": "fuwa3e-khac-gi-thu-nghiem-nho-co-iem-dung-097",
+      "publish_at": null,
+      "scheduled_at": "2026-11-23T12:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+      "anchor": "fuwa3e khác gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Khác Gì — thử nghiệm nhỏ có điểm dừng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-23T12:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:11:44+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

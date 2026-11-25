@@ -1,0 +1,49 @@
+{
+  "instance_id": "2026-11-wp-200:POST-005:075",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-005",
+  "title": "Đọc nhãn chất tẩy rửa: bộ tiêu chí đánh giá trước khi chọn cho gia đình",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261116T0900\\body.html",
+  "target_url": "https://fuwa.com.vn/fuwa3e-co-tot-khong/",
+  "anchor": "fuwa3e có tốt không",
+  "rel": "nofollow",
+  "slug": "doc-nhan-chat-tay-rua-bo-tieu-chi-danh-gia",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-1-04-hanh-trinh-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-2-05-nha-may-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-3-03-nghien-cuu-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-4-10-b2c-context-1.jpg"
+  ],
+  "category_id": 689513066,
+  "category_name": "Tẩy Rửa Sinh Học",
+  "featured_media_id": 2492,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-17T10:30:00+07:00",
+  "qa_report": {
+    "visible_word_count": 2058,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 8,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Bộ tiêu chí đọc nhãn và thử nghiệm nhỏ trước khi chọn sản phẩm, không paraphrase bài Agent 1",
+    "image_diversity_check": "PASS; 4 media mới, không dùng media của WP Post 2403",
+    "external_write_authorized": true,
+    "media_repair": {
+      "status": "PASS",
+      "source": "local media_prepared derivatives",
+      "derived_ratio": "1:1",
+      "max_bytes": 100000,
+      "uploaded_media_ids": [
+        2492,
+        2493,
+        2494,
+        2495
+      ],
+      "reuse_policy": "IMAGE_REUSE_ROTATION"
+    }
+  }
+}

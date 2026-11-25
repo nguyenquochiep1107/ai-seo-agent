@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-006:102",
+      "post_id": 2730,
+      "post_code": "POST-006",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2730",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2730",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-khac-gi-toi-uu-chi-phi-theo-lan-dung-102/",
+      "slug": "fuwa3e-khac-gi-toi-uu-chi-phi-theo-lan-dung-102",
+      "publish_at": null,
+      "scheduled_at": "2026-11-23T16:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+      "anchor": "fuwa3e khác gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Khác Gì — tối ưu chi phí theo lần dùng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-23T16:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:12:46+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

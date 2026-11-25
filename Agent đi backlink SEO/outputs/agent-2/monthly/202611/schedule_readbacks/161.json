@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-010:172",
+      "post_id": 2862,
+      "post_code": "POST-010",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2862",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2862",
+      "backlink": "https://fuwabiotech.wordpress.com/chung-nhan-fuwa3e-routine-cho-gia-inh-ban-ron-172/",
+      "slug": "chung-nhan-fuwa3e-routine-cho-gia-inh-ban-ron-172",
+      "publish_at": null,
+      "scheduled_at": "2026-11-28T18:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+      "anchor": "chứng nhận fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Chứng Nhận Fuwa3E — routine cho gia đình bận rộn",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-28T18:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:26:32+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

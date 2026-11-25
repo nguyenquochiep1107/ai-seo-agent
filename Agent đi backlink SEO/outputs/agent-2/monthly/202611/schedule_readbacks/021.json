@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-002:026",
+      "post_id": 2582,
+      "post_code": "POST-002",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2582",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2582",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-la-gi-so-sanh-theo-tieu-chi-trung-lap-026/",
+      "slug": "fuwa3e-la-gi-so-sanh-theo-tieu-chi-trung-lap-026",
+      "publish_at": null,
+      "scheduled_at": "2026-11-17T18:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/",
+      "anchor": "fuwa3e là gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Là Gì — so sánh theo tiêu chí trung lập",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-17T18:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T10:57:37+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

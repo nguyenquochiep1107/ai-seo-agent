@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:070",
+      "post_id": 2670,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2670",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2670",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-chon-theo-vat-lieu-va-be-mat-070/",
+      "slug": "nuoc-giat-fuwa-chon-theo-vat-lieu-va-be-mat-070",
+      "publish_at": null,
+      "scheduled_at": "2026-11-21T11:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — chọn theo vật liệu và bề mặt",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-21T11:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:06:40+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

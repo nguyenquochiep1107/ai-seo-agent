@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-001:006",
+      "post_id": 2544,
+      "post_code": "POST-001",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2544",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2544",
+      "backlink": "https://fuwabiotech.wordpress.com/eco-enzyme-fuwa3e-cach-oc-sau-truong-thong-tin-006/",
+      "slug": "eco-enzyme-fuwa3e-cach-oc-sau-truong-thong-tin-006",
+      "publish_at": null,
+      "scheduled_at": "2026-11-16T13:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+      "anchor": "eco enzyme fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Eco Enzyme Fuwa3E — cách đọc sáu trường thông tin",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-16T13:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T10:53:28+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

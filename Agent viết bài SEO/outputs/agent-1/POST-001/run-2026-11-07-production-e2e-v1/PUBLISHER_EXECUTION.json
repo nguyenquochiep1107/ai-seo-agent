@@ -1,0 +1,62 @@
+{
+  "post_code": "POST-001",
+  "focus_keyword": "eco enzyme fuwa3e",
+  "category": "Eco Enzyme",
+  "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\DRAFT.md",
+  "media_plan": {
+    "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1",
+    "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\IMAGE_BRIEF.md",
+    "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\IMAGE_MANIFEST.md",
+    "assets": [],
+    "status": "IMAGE_NEEDS_REVIEW",
+    "issues": [
+      "NO_AUTHORIZED_LOCAL_IMAGE_ASSET"
+    ]
+  },
+  "qa_status": "PASS",
+  "write_executed": true,
+  "publish_readiness": "NOT_READY_FOR_PUBLISH",
+  "warnings": [
+    "NO_AUTHORIZED_LOCAL_IMAGE_ASSET"
+  ],
+  "preflight": {
+    "authenticated_user": {
+      "id": 10095,
+      "role": [
+        "author"
+      ]
+    },
+    "category": {
+      "name": "Eco Enzyme",
+      "id": 679
+    },
+    "duplicate_candidates": []
+  },
+  "status": "DRAFT_CREATED",
+  "post_id": 21117,
+  "verification": {
+    "post": {
+      "id": 21117,
+      "status": "draft",
+      "slug": "eco-enzyme-fuwa3e-doc-thanh-phan",
+      "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21117&action=edit"
+    },
+    "identity_checks": {
+      "post_id": true,
+      "post_type": true,
+      "status": true,
+      "slug": true,
+      "title": true,
+      "category": true,
+      "content": true
+    },
+    "categories": [
+      679
+    ],
+    "content_raw_length": 18812
+  },
+  "post_attempts": 1,
+  "rank_math": {
+    "status": "RANK_MATH_FOCUS_KEYWORD_NOT_REQUESTED"
+  }
+}

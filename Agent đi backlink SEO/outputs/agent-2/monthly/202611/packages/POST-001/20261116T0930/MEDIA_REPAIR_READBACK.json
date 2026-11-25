@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-001:003",
+  "post_id": 2459,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2459,
+      "media_id": 2482,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/source-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2459,
+      "media_id": 2483,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/source-2.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2459,
+      "media_id": 2484,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/source-3.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2459,
+      "media_id": 2485,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/source-4.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2459,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Eco Enzyme FUWA3E và cách xây routine làm sạch theo vật liệu",
+    "url": "https://fuwabiotech.wordpress.com/?p=2459",
+    "slug": "eco-enzyme-fuwa3e-routine-lam-sach-theo-vat-lieu",
+    "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+    "anchor": "eco enzyme fuwa3e",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      21754687
+    ],
+    "category_names": [
+      "Eco Enzyme"
+    ],
+    "featured_media_ids": [
+      2482
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/source-1.jpg"
+    ],
+    "date": "2026-11-16T11:30:00+07:00",
+    "modified": "2026-11-16T10:31:05+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-001:003",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

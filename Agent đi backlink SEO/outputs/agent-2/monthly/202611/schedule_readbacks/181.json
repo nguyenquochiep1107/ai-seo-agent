@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-011:193",
+      "post_id": 2902,
+      "post_code": "POST-011",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2902",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2902",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-thuan-chay-mua-online-va-kiem-tra-kenh-193/",
+      "slug": "fuwa3e-thuan-chay-mua-online-va-kiem-tra-kenh-193",
+      "publish_at": null,
+      "scheduled_at": "2026-11-30T14:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-thuan-chay/",
+      "anchor": "fuwa3e thuần chay",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Thuần Chay — mua online và kiểm tra kênh",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-30T14:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:30:35+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

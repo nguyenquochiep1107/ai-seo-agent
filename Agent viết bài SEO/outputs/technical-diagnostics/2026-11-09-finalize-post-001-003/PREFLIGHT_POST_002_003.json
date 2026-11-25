@@ -1,0 +1,89 @@
+{
+  "manifest_sha256": "0ba5290d0fe95111a39fb1a52ad9a2d3e2b3e14ad2ef991693a2fedb35b6f046",
+  "schedule_time": "09:00",
+  "post_codes": [
+    "POST-002",
+    "POST-003"
+  ],
+  "ready": true,
+  "items": [
+    {
+      "post_code": "POST-002",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21134,
+        "status": "draft",
+        "slug": "fuwa3e-la-gi",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21134&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e là gì",
+        "post_id": 21134,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-002",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21135,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-002",
+        "planned_date": "2026-11-10",
+        "scheduled_at": "2026-11-10T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-003",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21144,
+        "status": "draft",
+        "slug": "fuwa3e-home-care",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21144&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e home care",
+        "post_id": 21144,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-003",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21145,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-003",
+        "planned_date": "2026-11-12",
+        "scheduled_at": "2026-11-12T09:00:00",
+        "action": "SCHEDULE"
+      }
+    }
+  ]
+}

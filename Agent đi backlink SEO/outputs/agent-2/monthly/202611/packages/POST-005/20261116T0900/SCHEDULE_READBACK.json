@@ -1,0 +1,25 @@
+{
+  "readbacks": [
+    {
+      "post_id": 2410,
+      "post_code": "POST-005",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2410",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2410",
+      "backlink": "https://fuwabiotech.wordpress.com/doc-nhan-chat-tay-rua-bo-tieu-chi-danh-gia/",
+      "slug": "doc-nhan-chat-tay-rua-bo-tieu-chi-danh-gia",
+      "publish_at": null,
+      "scheduled_at": "2026-11-17T10:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-co-tot-khong/",
+      "anchor": "fuwa3e có tốt không",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Đọc nhãn chất tẩy rửa: bộ tiêu chí đánh giá trước khi chọn cho gia đình",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-17T10:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-17T10:30:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

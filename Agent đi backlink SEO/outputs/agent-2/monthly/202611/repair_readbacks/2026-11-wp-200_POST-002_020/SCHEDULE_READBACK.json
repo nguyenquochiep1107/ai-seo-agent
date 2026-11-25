@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-002:020",
+      "post_id": 2450,
+      "post_code": "POST-002",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2450",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2450",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-la-gi-cach-doc-thuong-hieu-san-pham/",
+      "slug": "fuwa3e-la-gi-cach-doc-thuong-hieu-san-pham",
+      "publish_at": null,
+      "scheduled_at": "2026-11-17T13:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/",
+      "anchor": "fuwa3e là gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "FUWA3E là gì? Cách đọc thương hiệu, sản phẩm và hướng dẫn",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-17T13:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T10:33:35+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

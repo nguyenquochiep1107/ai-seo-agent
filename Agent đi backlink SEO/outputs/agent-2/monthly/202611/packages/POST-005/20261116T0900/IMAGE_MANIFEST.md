@@ -1,0 +1,8 @@
+# Image manifest — POST-005 backlink package
+
+| # | Placement | Media ID | URL | ALT | Caption | License/source |
+|---:|---|---:|---|---|---|---|
+| 1 | H2.1 + Featured | 2406 | `https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-1-04-hanh-trinh.jpg` | Hành trình thương hiệu FUWA3E trong bối cảnh phát triển sản phẩm làm sạch | Câu chuyện thương hiệu là một lớp thông tin; tiêu chí sử dụng cụ thể mới quyết định sản phẩm có phù hợp hay không. | Asset thương hiệu do chủ dự án cung cấp trong Agent 1 Content plant/Asset |
+| 2 | H2.2 | 2407 | `https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-2-05-nha-may.jpg` | Không gian sản xuất và đóng gói sản phẩm FUWA3E | Thông tin về sản xuất cần được đọc đúng phạm vi, không tự biến ảnh minh họa thành chứng nhận hoặc thử nghiệm. | Asset thương hiệu do chủ dự án cung cấp trong Agent 1 Content plant/Asset |
+| 3 | H2.3 | 2408 | `https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-3-03-nghien-cuu.jpg` | Hoạt động nghiên cứu và kiểm tra trong không gian làm việc của FUWA3E | Thử nghiệm nhỏ nên có mục tiêu rõ ràng, điều kiện ổn định và điểm dừng khi thấy dấu hiệu không phù hợp. | Asset thương hiệu do chủ dự án cung cấp trong Agent 1 Content plant/Asset |
+| 4 | H2.4 | 2409 | `https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-4-10-b2c-context.jpg` | Gia đình sử dụng sản phẩm làm sạch FUWA3E trong không gian sống | Quyết định tốt là quyết định phù hợp với công việc, vật liệu và thói quen thực tế của gia đình. | Asset thương hiệu do chủ dự án cung cấp trong Agent 1 Content plant/Asset |

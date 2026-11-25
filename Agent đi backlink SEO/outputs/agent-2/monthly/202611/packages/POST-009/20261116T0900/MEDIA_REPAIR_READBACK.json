@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-009:147",
+  "post_id": 2438,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2438,
+      "media_id": 2512,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2438,
+      "media_id": 2513,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2438,
+      "media_id": 2514,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2438,
+      "media_id": 2515,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2438,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Trạm refill FUWA3E: checklist chuẩn bị chai và thao tác an toàn",
+    "url": "https://fuwabiotech.wordpress.com/?p=2438",
+    "slug": "tram-refill-fuwa3e-checklist-chuan-bi-chai",
+    "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+    "anchor": "trạm refill fuwa3e",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      524458593
+    ],
+    "category_names": [
+      "Kinh Tế Tuần Hoàn"
+    ],
+    "featured_media_ids": [
+      2512
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-01-1.jpg"
+    ],
+    "date": "2026-11-26T19:45:00+07:00",
+    "modified": "2026-11-16T10:32:48+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-009:147",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

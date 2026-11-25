@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-001:002",
+  "post_id": 2449,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2449,
+      "media_id": 2477,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-02-4.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2449,
+      "media_id": 2478,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-03-4.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2449,
+      "media_id": 2479,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-04-4.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2449,
+      "media_id": 2480,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-05-4.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2449,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Hiểu Eco Enzyme FUWA3E: cách đọc nguyên liệu, công dụng và hướng dẫn",
+    "url": "https://fuwabiotech.wordpress.com/?p=2449",
+    "slug": "hieu-eco-enzyme-fuwa3e-cach-doc-thong-tin",
+    "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+    "anchor": "eco enzyme fuwa3e",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      21754687
+    ],
+    "category_names": [
+      "Eco Enzyme"
+    ],
+    "featured_media_ids": [
+      2477
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-02-4.jpg"
+    ],
+    "date": "2026-11-16T10:45:00+07:00",
+    "modified": "2026-11-16T10:30:48+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-001:002",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

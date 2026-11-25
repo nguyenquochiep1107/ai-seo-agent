@@ -1,0 +1,177 @@
+{
+  "manifest_sha256": "d76359058962b852587bdb87ba86bcd6475515af59af68c803c39133fb5fd53d",
+  "schedule_time": "09:00",
+  "post_codes": [
+    "POST-001",
+    "POST-002",
+    "POST-003",
+    "POST-004",
+    "POST-005",
+    "POST-006",
+    "POST-007",
+    "POST-008",
+    "POST-009",
+    "POST-010",
+    "POST-011"
+  ],
+  "ready": false,
+  "items": [
+    {
+      "post_code": "POST-001",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21120,
+        "status": "draft",
+        "slug": "eco-enzyme-fuwa3e-doc-thanh-phan",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21120&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "eco enzyme fuwa3e",
+        "post_id": 21120,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-001",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21121,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-001",
+        "planned_date": "2026-11-07",
+        "scheduled_at": "2026-11-07T09:00:00",
+        "action": "PUBLISH_PAST_DUE"
+      }
+    },
+    {
+      "post_code": "POST-002",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21134,
+        "status": "draft",
+        "slug": "fuwa3e-la-gi",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21134&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e là gì",
+        "post_id": 21134,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-002",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21135,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-002",
+        "planned_date": "2026-11-10",
+        "scheduled_at": "2026-11-10T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-003",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21144,
+        "status": "draft",
+        "slug": "fuwa3e-home-care",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21144&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e home care",
+        "post_id": 21144,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-003",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21145,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-003",
+        "planned_date": "2026-11-12",
+        "scheduled_at": "2026-11-12T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-004",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-004"
+    },
+    {
+      "post_code": "POST-005",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-005"
+    },
+    {
+      "post_code": "POST-006",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-006"
+    },
+    {
+      "post_code": "POST-007",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-007"
+    },
+    {
+      "post_code": "POST-008",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-008"
+    },
+    {
+      "post_code": "POST-009",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-009"
+    },
+    {
+      "post_code": "POST-010",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-010"
+    },
+    {
+      "post_code": "POST-011",
+      "status": "BLOCKED",
+      "reason": "no DRAFT.md found for POST-011"
+    }
+  ]
+}

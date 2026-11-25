@@ -1,0 +1,41 @@
+{
+  "readbacks": [
+    {
+      "post_id": 2394,
+      "source_row": 3,
+      "post_code": "POST-001",
+      "status": "publish",
+      "public_permalink": "https://fuwabiotech.wordpress.com/2026/11/12/chon-san-pham-lam-sach-theo-khu-vuc-post-001/",
+      "publish_at": "2026-11-12T16:53:37+07:00",
+      "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+      "anchor": "eco enzyme fuwa3e",
+      "rel": "nofollow",
+      "word_count": 2059,
+      "angle": "Những điều dễ hiểu sai về Eco Enzyme và cách kiểm tra thông tin trước khi áp dụng",
+      "qa_summary": "QA PASS; public GET readback verified title/content/target URL/anchor/rel/internal link/category/media/Featured Image",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-14T11:34:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    },
+    {
+      "post_id": 2403,
+      "post_code": "POST-001",
+      "status": "publish",
+      "slug": "routine-lam-sach-theo-vat-lieu",
+      "permalink": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+      "public_permalink": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+      "publish_at": "2026-11-15T09:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+      "anchor": "eco enzyme fuwa3e",
+      "rel": "nofollow",
+      "word_count": 2038,
+      "angle": "Routine làm sạch theo vật liệu và loại chất bẩn",
+      "qa_summary": "QA PASS; public GET readback verified status=publish, permalink, target URL/anchor/rel/internal link/category/4 media/Featured Image",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-14T11:34:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

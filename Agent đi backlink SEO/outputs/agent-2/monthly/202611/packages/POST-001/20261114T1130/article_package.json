@@ -1,0 +1,35 @@
+{
+  "instance_id": "2026-11-wp-200:POST-001:001",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-001",
+  "title": "Routine làm sạch theo vật liệu: cách đọc nhãn và chọn giải pháp phù hợp",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261114T1130\\body.html",
+  "target_url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+  "anchor": "eco enzyme fuwa3e",
+  "rel": "nofollow",
+  "slug": "routine-lam-sach-theo-vat-lieu",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/01-vung-dua.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/02-nguyen-lieu.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/section-2-kitchen.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/10-b2c-context.jpg"
+  ],
+  "category_id": 21754687,
+  "category_name": "Eco Enzyme",
+  "featured_media_id": 2395,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/09/24/khi-nao-nen-uu-tien-giai-phap-lam-sach-tu-sinh-hoc/",
+  "qa_status": "PASS",
+  "target_status": "publish",
+  "schedule_at": "2026-11-15T09:30:00+07:00",
+  "qa_report": {
+    "visible_word_count": 2038,
+    "word_count_gate": "PASS",
+    "h2_count": 6,
+    "h3_count": 7,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Xây dựng routine theo vật liệu và loại chất bẩn, không lặp lại bài POST-001 đã có",
+    "external_write_authorized": true
+  }
+}

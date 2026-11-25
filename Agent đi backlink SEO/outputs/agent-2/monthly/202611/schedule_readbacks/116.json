@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-007:124",
+      "post_id": 2772,
+      "post_code": "POST-007",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2772",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2772",
+      "backlink": "https://fuwabiotech.wordpress.com/mua-fuwa3e-o-au-khi-oi-san-pham-lam-sach-124/",
+      "slug": "mua-fuwa3e-o-au-khi-oi-san-pham-lam-sach-124",
+      "publish_at": null,
+      "scheduled_at": "2026-11-25T12:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/mua-fuwa3e-o-dau/",
+      "anchor": "mua fuwa3e ở đâu",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Mua Fuwa3E Ở Đâu — khi đổi sản phẩm làm sạch",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-25T12:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:17:04+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-002:020",
+  "post_id": 2450,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2450,
+      "media_id": 2487,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2450,
+      "media_id": 2488,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2450,
+      "media_id": 2489,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2450,
+      "media_id": 2490,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2450,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "FUWA3E là gì? Cách đọc thương hiệu, sản phẩm và hướng dẫn",
+    "url": "https://fuwabiotech.wordpress.com/?p=2450",
+    "slug": "fuwa3e-la-gi-cach-doc-thuong-hieu-san-pham",
+    "target_url": "https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/",
+    "anchor": "fuwa3e là gì",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      689513066
+    ],
+    "category_names": [
+      "Tẩy Rửa Sinh Học"
+    ],
+    "featured_media_ids": [
+      2487
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-002-01-1.jpg"
+    ],
+    "date": "2026-11-17T13:45:00+07:00",
+    "modified": "2026-11-16T10:31:23+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-002:020",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

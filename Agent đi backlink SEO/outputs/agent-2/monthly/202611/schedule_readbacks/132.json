@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-008:141",
+      "post_id": 2804,
+      "post_code": "POST-008",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2804",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2804",
+      "backlink": "https://fuwabiotech.wordpress.com/gia-fuwa3e-giai-ap-cau-hoi-thuong-gap-141/",
+      "slug": "gia-fuwa3e-giai-ap-cau-hoi-thuong-gap-141",
+      "publish_at": null,
+      "scheduled_at": "2026-11-26T15:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/gia-fuwa3e/",
+      "anchor": "giá fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Giá Fuwa3E — giải đáp câu hỏi thường gặp",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-26T15:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:20:31+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

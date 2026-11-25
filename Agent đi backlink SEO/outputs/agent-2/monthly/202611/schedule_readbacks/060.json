@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:065",
+      "post_id": 2660,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2660",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2660",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-toi-uu-chi-phi-theo-lan-dung-065/",
+      "slug": "nuoc-giat-fuwa-toi-uu-chi-phi-theo-lan-dung-065",
+      "publish_at": null,
+      "scheduled_at": "2026-11-20T18:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — tối ưu chi phí theo lần dùng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-20T18:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:05:40+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

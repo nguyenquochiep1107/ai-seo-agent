@@ -1,0 +1,25 @@
+{
+  "readbacks": [
+    {
+      "post_id": 2415,
+      "post_code": "POST-006",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2415",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2415",
+      "backlink": "https://fuwabiotech.wordpress.com/so-sanh-chat-tay-rua-6-lop-thong-tin/",
+      "slug": "so-sanh-chat-tay-rua-6-lop-thong-tin",
+      "publish_at": null,
+      "scheduled_at": "2026-11-19T10:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-khac-gi/",
+      "anchor": "fuwa3e khác gì",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "So sánh chất tẩy rửa theo 6 lớp thông tin trước khi đổi sản phẩm",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-19T10:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-19T10:30:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

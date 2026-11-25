@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-009:161",
+      "post_id": 2842,
+      "post_code": "POST-009",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2842",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2842",
+      "backlink": "https://fuwabiotech.wordpress.com/tram-refill-fuwa3e-chon-theo-vat-lieu-va-be-mat-161/",
+      "slug": "tram-refill-fuwa3e-chon-theo-vat-lieu-va-be-mat-161",
+      "publish_at": null,
+      "scheduled_at": "2026-11-28T10:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+      "anchor": "trạm refill fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Trạm Refill Fuwa3E — chọn theo vật liệu và bề mặt",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-28T10:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:24:30+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

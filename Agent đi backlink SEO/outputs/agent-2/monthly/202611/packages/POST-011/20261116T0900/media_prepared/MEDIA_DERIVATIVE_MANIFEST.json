@@ -1,0 +1,62 @@
+{
+  "max_bytes": 100000,
+  "target_ratio": "1:1",
+  "items": [
+    {
+      "source": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media\\post-011-01.jpg",
+      "derived": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media_prepared\\post-011-01.jpg",
+      "source_width": 475,
+      "source_height": 650,
+      "source_bytes": 28380,
+      "derived_width": 900,
+      "derived_height": 900,
+      "derived_bytes": 45933,
+      "quality": 88,
+      "crop": "center_1x1",
+      "sha256": "aafe65c3b1ddfe10ed67236a8fded536cd5ed47ad6121b36a592014f73501259",
+      "status": "READY_FOR_VISUAL_REVIEW"
+    },
+    {
+      "source": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media\\post-011-02.jpg",
+      "derived": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media_prepared\\post-011-02.jpg",
+      "source_width": 625,
+      "source_height": 342,
+      "source_bytes": 32781,
+      "derived_width": 900,
+      "derived_height": 900,
+      "derived_bytes": 68524,
+      "quality": 88,
+      "crop": "center_1x1",
+      "sha256": "4aed40426292edd06a8d208001f1a9fce0ecf5a21e05682685e2d62ecdf15470",
+      "status": "READY_FOR_VISUAL_REVIEW"
+    },
+    {
+      "source": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media\\post-011-03.jpg",
+      "derived": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media_prepared\\post-011-03.jpg",
+      "source_width": 441,
+      "source_height": 650,
+      "source_bytes": 83520,
+      "derived_width": 900,
+      "derived_height": 900,
+      "derived_bytes": 92342,
+      "quality": 76,
+      "crop": "center_1x1",
+      "sha256": "00f6fffe09ef20e4e8686b48b280acffda8d55113c6fc48f2dd3e60a288903b3",
+      "status": "READY_FOR_VISUAL_REVIEW"
+    },
+    {
+      "source": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media\\post-011-04.jpg",
+      "derived": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261116T0900\\media_prepared\\post-011-04.jpg",
+      "source_width": 1600,
+      "source_height": 1067,
+      "source_bytes": 365613,
+      "derived_width": 900,
+      "derived_height": 900,
+      "derived_bytes": 93432,
+      "quality": 52,
+      "crop": "center_1x1",
+      "sha256": "b99e7519c2f22c64b6943336c1dd322e95a690cd8f82dc4d84f0d47bbbbad712",
+      "status": "READY_FOR_VISUAL_REVIEW"
+    }
+  ]
+}

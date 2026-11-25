@@ -1,0 +1,26 @@
+{
+  "post_id_in_plan": "POST-001",
+  "source_workbook": "D:\\Codex\\Project\\AI SEO Agent\\Agent viết bài SEO\\Content plant\\FUWA3E_AGENT1_CONTENT_PLAN_SEO_GEO_LICH_07_30_11_2026.xlsx",
+  "source_sheet": "01_CONTENT_PLAN",
+  "planned_date": "2026-11-07",
+  "primary_keyword": "eco enzyme fuwa3e",
+  "target_source": {
+    "site": "https://fuwa.com.vn",
+    "post_id": 21280,
+    "url": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+    "status": "publish",
+    "category_id": 679
+  },
+  "wordpress_com": {
+    "site_id": 256101379,
+    "site_url": "https://fuwabiotech.wordpress.com"
+  },
+  "title": "5 câu hỏi đọc nhanh nhãn Eco-Enzyme trước khi chọn sản phẩm",
+  "body_file": "DRAFT_BODY.html",
+  "anchor": "eco enzyme fuwa3e",
+  "target_link": "https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/",
+  "rel": "nofollow",
+  "writer_status": "REVIEW_NEAR_DUPLICATE",
+  "write_to_wordpress": false,
+  "qa_report": "QA_REPORT.md"
+}

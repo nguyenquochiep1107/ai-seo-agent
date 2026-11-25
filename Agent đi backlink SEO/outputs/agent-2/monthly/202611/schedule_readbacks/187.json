@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-011:199",
+      "post_id": 2915,
+      "post_code": "POST-011",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2915",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2915",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-thuan-chay-oi-chieu-tai-lieu-va-bang-chung-199/",
+      "slug": "fuwa3e-thuan-chay-oi-chieu-tai-lieu-va-bang-chung-199",
+      "publish_at": null,
+      "scheduled_at": "2026-11-30T19:00:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-thuan-chay/",
+      "anchor": "fuwa3e thuần chay",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Thuần Chay — đối chiếu tài liệu và bằng chứng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-30T19:00:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:31:51+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

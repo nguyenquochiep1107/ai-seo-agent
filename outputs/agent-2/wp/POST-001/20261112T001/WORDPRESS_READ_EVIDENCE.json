@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-12T15:13:30+07:00",
+  "site_id": 256101379,
+  "site_url": "https://fuwabiotech.wordpress.com",
+  "site_metadata_get": {"http_status": 200, "result": "PASS_PUBLIC_METADATA_ONLY"},
+  "authenticated_draft_posts_get": {"http_status": 200, "result": "PASS", "records_read": 1, "found": 1},
+  "authenticated_published_posts_metadata_get": {"http_status": 200, "result": "PASS", "records_read": 100, "found": 456},
+  "connected_read": "PASS",
+  "write_attempted": false,
+  "token_or_secret_recorded": false
+}

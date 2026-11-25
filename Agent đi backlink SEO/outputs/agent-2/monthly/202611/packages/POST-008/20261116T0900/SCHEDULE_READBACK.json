@@ -1,0 +1,25 @@
+{
+  "readbacks": [
+    {
+      "post_id": 2425,
+      "post_code": "POST-008",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2425",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2425",
+      "backlink": "https://fuwabiotech.wordpress.com/doc-gia-fuwa3e-7-thong-tin-truoc-khi-dat-hang/",
+      "slug": "doc-gia-fuwa3e-7-thong-tin-truoc-khi-dat-hang",
+      "publish_at": null,
+      "scheduled_at": "2026-11-24T10:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/gia-fuwa3e/",
+      "anchor": "giá fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Đọc giá FUWA3E: 7 trường thông tin cần kiểm tra trước khi đặt hàng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-24T10:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-24T10:30:00+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

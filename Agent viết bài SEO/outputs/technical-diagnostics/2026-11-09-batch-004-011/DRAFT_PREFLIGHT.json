@@ -1,0 +1,176 @@
+{
+  "ready": true,
+  "manifest_sha256": "b1b10c26aeb904351d66d8b210bcea214b47658e9a9ab78162fe6951268cd20a",
+  "post_codes": [
+    "POST-004",
+    "POST-005",
+    "POST-006",
+    "POST-007",
+    "POST-008",
+    "POST-009",
+    "POST-010",
+    "POST-011"
+  ],
+  "items": [
+    {
+      "post_code": "POST-004",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-005",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-006",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-007",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-008",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Sản Phẩm Tẩy Rửa",
+          "id": 681,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-009",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Mô Hình Kinh Tế Tuần Hoàn",
+          "id": 678,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-010",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Chứng Nhận An Toàn",
+          "id": 680,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    },
+    {
+      "post_code": "POST-011",
+      "status": "DRAFT_READY_TO_CREATE",
+      "preflight": {
+        "authenticated_user": {
+          "id": 10095,
+          "role": [
+            "author"
+          ]
+        },
+        "category": {
+          "name": "Chứng Nhận An Toàn",
+          "id": 680,
+          "resolution": "administrator_supplied_registry",
+          "source": "Administrator-provided WordPress category edit URL, 2026-11-07.",
+          "wordpress_readback_required": true
+        },
+        "duplicate_candidates": []
+      }
+    }
+  ]
+}

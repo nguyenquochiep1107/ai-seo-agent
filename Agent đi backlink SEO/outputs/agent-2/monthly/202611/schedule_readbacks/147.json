@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-009:157",
+      "post_id": 2834,
+      "post_code": "POST-009",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2834",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2834",
+      "backlink": "https://fuwabiotech.wordpress.com/tram-refill-fuwa3e-mua-online-va-kiem-tra-kenh-157/",
+      "slug": "tram-refill-fuwa3e-mua-online-va-kiem-tra-kenh-157",
+      "publish_at": null,
+      "scheduled_at": "2026-11-27T16:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+      "anchor": "trạm refill fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Trạm Refill Fuwa3E — mua online và kiểm tra kênh",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-27T16:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:23:40+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

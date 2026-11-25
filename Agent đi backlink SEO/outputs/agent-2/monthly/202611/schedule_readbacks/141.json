@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-009:151",
+      "post_id": 2822,
+      "post_code": "POST-009",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2822",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2822",
+      "backlink": "https://fuwabiotech.wordpress.com/tram-refill-fuwa3e-thu-nghiem-nho-co-iem-dung-151/",
+      "slug": "tram-refill-fuwa3e-thu-nghiem-nho-co-iem-dung-151",
+      "publish_at": null,
+      "scheduled_at": "2026-11-27T12:15:00+07:00",
+      "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+      "anchor": "trạm refill fuwa3e",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Trạm Refill Fuwa3E — thử nghiệm nhỏ có điểm dừng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-27T12:15:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:22:27+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

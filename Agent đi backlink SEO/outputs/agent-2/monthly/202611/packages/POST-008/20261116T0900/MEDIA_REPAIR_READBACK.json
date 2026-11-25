@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-008:129",
+  "post_id": 2425,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2425,
+      "media_id": 2507,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-008-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2425,
+      "media_id": 2508,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-008-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2425,
+      "media_id": 2509,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-008-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2425,
+      "media_id": 2510,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-008-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2425,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Đọc giá FUWA3E: 7 trường thông tin cần kiểm tra trước khi đặt hàng",
+    "url": "https://fuwabiotech.wordpress.com/?p=2425",
+    "slug": "doc-gia-fuwa3e-7-thong-tin-truoc-khi-dat-hang",
+    "target_url": "https://fuwa.com.vn/gia-fuwa3e/",
+    "anchor": "giá fuwa3e",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      689513066
+    ],
+    "category_names": [
+      "Tẩy Rửa Sinh Học"
+    ],
+    "featured_media_ids": [
+      2507
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-008-01-1.jpg"
+    ],
+    "date": "2026-11-24T10:30:00+07:00",
+    "modified": "2026-11-16T10:32:31+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-008:129",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

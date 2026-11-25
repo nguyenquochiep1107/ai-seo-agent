@@ -1,0 +1,129 @@
+{
+  "manifest_sha256": "3aa372a7157a3a7425a0dd825649568122677d92f547ef0a6dfc60948d3d7e75",
+  "schedule_time": "09:00",
+  "post_codes": [
+    "POST-001",
+    "POST-002",
+    "POST-003"
+  ],
+  "ready": true,
+  "items": [
+    {
+      "post_code": "POST-001",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21120,
+        "status": "draft",
+        "slug": "eco-enzyme-fuwa3e-doc-thanh-phan",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21120&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "eco enzyme fuwa3e",
+        "post_id": 21120,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-001",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21121,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-001",
+        "planned_date": "2026-11-07",
+        "scheduled_at": "2026-11-07T09:00:00",
+        "action": "PUBLISH_PAST_DUE"
+      }
+    },
+    {
+      "post_code": "POST-002",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21134,
+        "status": "draft",
+        "slug": "fuwa3e-la-gi",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21134&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e là gì",
+        "post_id": 21134,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-002",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21135,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-002",
+        "planned_date": "2026-11-10",
+        "scheduled_at": "2026-11-10T09:00:00",
+        "action": "SCHEDULE"
+      }
+    },
+    {
+      "post_code": "POST-003",
+      "status": "READY_FOR_FINALIZATION",
+      "post": {
+        "id": 21144,
+        "status": "draft",
+        "slug": "fuwa3e-home-care",
+        "edit_url": "https://fuwa.com.vn/wp-admin/post.php?post=21144&action=edit"
+      },
+      "identity_checks": {
+        "post_id": true,
+        "post_type": true,
+        "status": true,
+        "slug": true,
+        "title": true,
+        "category": true,
+        "post_code_binding": true,
+        "content": true
+      },
+      "rank_math": {
+        "state": "set",
+        "value": "fuwa3e home care",
+        "post_id": 21144,
+        "post_type": "post",
+        "status": "draft",
+        "post_code": "POST-003",
+        "binding_state": "bound"
+      },
+      "media": {
+        "featured_media": 21145,
+        "figure_count": 4
+      },
+      "finalization": {
+        "post_code": "POST-003",
+        "planned_date": "2026-11-12",
+        "scheduled_at": "2026-11-12T09:00:00",
+        "action": "SCHEDULE"
+      }
+    }
+  ]
+}

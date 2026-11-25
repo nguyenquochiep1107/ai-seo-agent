@@ -1,0 +1,27 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+.secrets/
+**/.secrets/
+*.dpapi
+**/*token*.json
+**/*credential*.json
+
+# Local environments and generated dependencies
+.venv/
+**/.venv/
+node_modules/
+**/node_modules/
+.pnpm-store/
+**/.pnpm-store/
+tmp/
+**/tmp/
+.tmp/
+**/.tmp/
+**/.runtime/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+

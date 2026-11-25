@@ -1,0 +1,49 @@
+{
+  "instance_id": "2026-11-wp-200:POST-007:111",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-007",
+  "title": "Mua FUWA3E ở đâu? Checklist xác minh kênh chính hãng trước khi thanh toán",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261116T0900\\body.html",
+  "target_url": "https://fuwa.com.vn/mua-fuwa3e-o-dau/",
+  "anchor": "mua fuwa3e ở đâu",
+  "rel": "nofollow",
+  "slug": "mua-fuwa3e-o-dau-checklist-xac-minh-kenh",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-01-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-02-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-03-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-04-1.jpg"
+  ],
+  "category_id": 689513066,
+  "category_name": "Tẩy Rửa Sinh Học",
+  "featured_media_id": 2502,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-21T10:30:00+07:00",
+  "qa_report": {
+    "visible_word_count": 2097,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 10,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Checklist xác minh kênh mua, nhãn, tổng chi phí và hậu kiểm; không lặp bài Agent 1",
+    "image_diversity_check": "PASS; media 2416–2419 mới và không dùng media của POST-005, POST-006 hoặc WP Post 2403",
+    "external_write_authorized": true,
+    "media_repair": {
+      "status": "PASS",
+      "source": "local media_prepared derivatives",
+      "derived_ratio": "1:1",
+      "max_bytes": 100000,
+      "uploaded_media_ids": [
+        2502,
+        2503,
+        2504,
+        2505
+      ],
+      "reuse_policy": "IMAGE_REUSE_ROTATION"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "instance_id": "2026-11-wp-200:POST-011:191",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-011",
+  "title": "Fuwa3E Thuần Chay — hướng dẫn cho người mới bắt đầu",
+  "body_file": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1300\\body.html",
+  "target_url": "https://fuwa.com.vn/fuwa3e-thuan-chay/",
+  "anchor": "fuwa3e thuần chay",
+  "rel": "nofollow",
+  "slug": "fuwa3e-thuan-chay-huong-dan-cho-nguoi-moi-bat-au-191",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-03-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-011-04-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-02-4.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-001-03-4.jpg"
+  ],
+  "category_id": 352451177,
+  "category_name": "Chứng Nhận An Toàn",
+  "featured_media_id": 2524,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-30T13:00+07:00",
+  "qa_report": {
+    "visible_word_count": 1946,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 8,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "hướng dẫn cho người mới bắt đầu",
+    "image_diversity_check": "IMAGE_REUSE_ROTATION; four distinct media in package; Featured rotation checked against recent packages",
+    "category_readback_required": true,
+    "external_write_authorized": true
+  }
+}

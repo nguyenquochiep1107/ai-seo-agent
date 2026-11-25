@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-007:111",
+  "post_id": 2420,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2420,
+      "media_id": 2502,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2420,
+      "media_id": 2503,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2420,
+      "media_id": 2504,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2420,
+      "media_id": 2505,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2420,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Mua FUWA3E ở đâu? Checklist xác minh kênh chính hãng trước khi thanh toán",
+    "url": "https://fuwabiotech.wordpress.com/?p=2420",
+    "slug": "mua-fuwa3e-o-dau-checklist-xac-minh-kenh",
+    "target_url": "https://fuwa.com.vn/mua-fuwa3e-o-dau/",
+    "anchor": "mua fuwa3e ở đâu",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      689513066
+    ],
+    "category_names": [
+      "Tẩy Rửa Sinh Học"
+    ],
+    "featured_media_ids": [
+      2502
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-007-01-1.jpg"
+    ],
+    "date": "2026-11-21T10:30:00+07:00",
+    "modified": "2026-11-16T10:32:14+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-007:111",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

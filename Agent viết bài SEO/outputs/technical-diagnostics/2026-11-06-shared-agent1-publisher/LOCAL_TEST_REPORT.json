@@ -1,0 +1,27 @@
+{
+  "scope": "offline_local_mock_only",
+  "test_command": ".venv\\Scripts\\python.exe -m unittest discover -q",
+  "tests_passed": 44,
+  "tests_failed": 0,
+  "status": "PASS",
+  "production_network_called": false,
+  "production_write_executed": false,
+  "post_001_mock_existing_draft_update": "PASS",
+  "post_002_mock_new_draft_create": "PASS",
+  "post_002_duplicate_prevention": "PASS",
+  "ambiguous_post_get_only_reconciliation": "PASS",
+  "rank_math_request_contract": "PASS",
+  "media_manifest_and_readback": "PASS",
+  "post_001_current_draft_quality": "FAIL_BLOCKED",
+  "post_001_quality_issues": [
+    "CONCLUSION_MUST_BE_ONE_PARAGRAPH",
+    "CONCLUSION_WORD_COUNT_OUT_OF_RANGE",
+    "CONCLUSION_CONTAINS_CTA_MARKER",
+    "CONCLUSION_CONTAINS_UNVERIFIED_NEW_TERMS"
+  ],
+  "php_lint": "NOT_RUN_PHP_RUNTIME_NOT_AVAILABLE",
+  "production_rank_math_bridge_installed": false,
+  "content_plan_modified": false,
+  "env_modified": false,
+  "markdown_rules_modified": false
+}

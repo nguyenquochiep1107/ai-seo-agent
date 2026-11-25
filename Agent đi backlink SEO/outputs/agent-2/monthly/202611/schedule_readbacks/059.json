@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:064",
+      "post_id": 2658,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2658",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2658",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-huong-dan-cho-nguoi-moi-bat-au-064/",
+      "slug": "nuoc-giat-fuwa-huong-dan-cho-nguoi-moi-bat-au-064",
+      "publish_at": null,
+      "scheduled_at": "2026-11-20T17:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — hướng dẫn cho người mới bắt đầu",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-20T17:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:05:27+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "audit_date": "2026-11-25",
+  "generated_at": "2026-11-25T08:15:57+07:00",
+  "site_id": 256101379,
+  "planned_instance_count": 12,
+  "readbacks": [],
+  "failures": [
+    {
+      "instance_id": "2026-11-wp-200:POST-007:121",
+      "post_id": 2766,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2766?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:122",
+      "post_id": 2768,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2768?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:123",
+      "post_id": 2770,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2770?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:124",
+      "post_id": 2772,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2772?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:125",
+      "post_id": 2774,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2774?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:126",
+      "post_id": 2776,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2776?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:127",
+      "post_id": 2778,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2778?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:128",
+      "post_id": 2780,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2780?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:130",
+      "post_id": 2782,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2782?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:131",
+      "post_id": 2784,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2784?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:132",
+      "post_id": 2786,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2786?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:133",
+      "post_id": 2788,
+      "error": "GET https://public-api.wordpress.com/rest/v1.1/sites/256101379/posts/2788?context=edit&fields=ID%2Csite_ID%2Ctitle%2Cstatus%2CURL%2Cslug%2Ccontent%2Cmodified%2Cdate%2Ccategories%2Cfeatured_image%2Cpost_thumbnail returned HTTP 403 (unauthorized)"
+    }
+  ],
+  "token_or_secret_recorded": false
+}

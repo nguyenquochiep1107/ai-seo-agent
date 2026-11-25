@@ -1,0 +1,49 @@
+{
+  "instance_id": "2026-11-wp-200:POST-009:147",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-009",
+  "title": "Trạm refill FUWA3E: checklist chuẩn bị chai và thao tác an toàn",
+  "body_file": "D:\\Codex\\Project\\AI SEO Agent\\Agent đi backlink SEO\\outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261116T0900\\body.html",
+  "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+  "anchor": "trạm refill fuwa3e",
+  "rel": "nofollow",
+  "slug": "tram-refill-fuwa3e-checklist-chuan-bi-chai",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-01-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-02-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-03-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-009-04-1.jpg"
+  ],
+  "category_id": 524458593,
+  "category_name": "Kinh Tế Tuần Hoàn",
+  "featured_media_id": 2512,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-26T19:45:00+07:00",
+  "qa_report": {
+    "visible_word_count": 1900,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 10,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "Checklist xác minh trạm, chuẩn bị chai, thao tác refill, rò rỉ và bảo quản; không lặp bài Agent 1",
+    "image_diversity_check": "PASS; media 2426–2429 mới và không dùng media của POST-005 đến POST-008 hoặc WP Post 2403",
+    "external_write_authorized": true,
+    "media_repair": {
+      "status": "PASS",
+      "source": "local media_prepared derivatives",
+      "derived_ratio": "1:1",
+      "max_bytes": 100000,
+      "uploaded_media_ids": [
+        2512,
+        2513,
+        2514,
+        2515
+      ],
+      "reuse_policy": "IMAGE_REUSE_ROTATION"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-003:050",
+      "post_id": 2630,
+      "post_code": "POST-003",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2630",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2630",
+      "backlink": "https://fuwabiotech.wordpress.com/fuwa3e-home-care-giai-ap-cau-hoi-thuong-gap-050/",
+      "slug": "fuwa3e-home-care-giai-ap-cau-hoi-thuong-gap-050",
+      "publish_at": null,
+      "scheduled_at": "2026-11-19T16:45:00+07:00",
+      "target_url": "https://fuwa.com.vn/fuwa3e-home-care-gom-nhung-gi/",
+      "anchor": "fuwa3e home care",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Fuwa3E Home Care — giải đáp câu hỏi thường gặp",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-19T16:45:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:02:29+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

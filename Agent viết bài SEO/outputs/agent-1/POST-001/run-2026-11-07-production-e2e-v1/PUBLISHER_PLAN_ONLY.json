@@ -1,0 +1,24 @@
+{
+  "post_code": "POST-001",
+  "focus_keyword": "eco enzyme fuwa3e",
+  "category": "Eco Enzyme",
+  "draft_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\DRAFT.md",
+  "media_plan": {
+    "draft_directory": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1",
+    "brief_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\IMAGE_BRIEF.md",
+    "manifest_path": "D:\\Codex\\Project\\AI SEO Agent\\outputs\\agent-1\\POST-001\\run-2026-11-07-production-e2e-v1\\IMAGE_MANIFEST.md",
+    "assets": [],
+    "status": "IMAGE_NEEDS_REVIEW",
+    "issues": [
+      "NO_AUTHORIZED_LOCAL_IMAGE_ASSET"
+    ]
+  },
+  "qa_status": "PASS",
+  "write_executed": false,
+  "publish_readiness": "NOT_READY_FOR_PUBLISH",
+  "warnings": [
+    "NO_AUTHORIZED_LOCAL_IMAGE_ASSET"
+  ],
+  "status": "PLAN_ONLY",
+  "next_action": "Review QA/media, then rerun with --execute and one-time Safety opt-in."
+}

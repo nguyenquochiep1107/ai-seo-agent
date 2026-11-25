@@ -1,0 +1,79 @@
+{
+  "instance_id": "2026-11-wp-200:POST-010:165",
+  "post_id": 2439,
+  "uploaded": [
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2439,
+      "media_id": 2517,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-01-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2439,
+      "media_id": 2518,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-02-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2439,
+      "media_id": 2519,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-03-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    },
+    {
+      "operation": "MEDIA_UPLOADED",
+      "post_id": 2439,
+      "media_id": 2520,
+      "media_url": "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-04-1.jpg",
+      "http_status": 200,
+      "publish_allowed": false,
+      "token_or_secret_recorded": false
+    }
+  ],
+  "draft_readback": {
+    "post_id": 2439,
+    "site_id": "256101379",
+    "status": "draft",
+    "title": "Đọc chứng nhận FUWA3E: cách kiểm tra phạm vi trước khi kết luận",
+    "url": "https://fuwabiotech.wordpress.com/?p=2439",
+    "slug": "doc-chung-nhan-fuwa3e-kiem-tra-pham-vi",
+    "target_url": "https://fuwa.com.vn/chung-nhan-fuwa3e/",
+    "anchor": "chứng nhận fuwa3e",
+    "rel": "nofollow",
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "category_ids": [
+      352451177
+    ],
+    "category_names": [
+      "Chứng Nhận An Toàn"
+    ],
+    "featured_media_ids": [
+      2517
+    ],
+    "featured_media_urls": [
+      "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-010-01-1.jpg"
+    ],
+    "date": "2026-11-28T13:00:00+07:00",
+    "modified": "2026-11-16T10:33:04+07:00",
+    "content_readback": true,
+    "media_readback": true,
+    "media_count": 4,
+    "media_urls_verified": true,
+    "http_status": 200,
+    "operation": "DRAFT_MEDIA_REPAIRED",
+    "instance_id": "2026-11-wp-200:POST-010:165",
+    "update_http_status": 200,
+    "publish_allowed": false,
+    "token_or_secret_recorded": false
+  }
+}

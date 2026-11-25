@@ -1,0 +1,26 @@
+{
+  "readbacks": [
+    {
+      "instance_id": "2026-11-wp-200:POST-004:074",
+      "post_id": 2678,
+      "post_code": "POST-004",
+      "status": "future",
+      "permalink": "https://fuwabiotech.wordpress.com/?p=2678",
+      "preview_url": "https://fuwabiotech.wordpress.com/?p=2678",
+      "backlink": "https://fuwabiotech.wordpress.com/nuoc-giat-fuwa-khung-quyet-inh-cuoi-cung-074/",
+      "slug": "nuoc-giat-fuwa-khung-quyet-inh-cuoi-cung-074",
+      "publish_at": null,
+      "scheduled_at": "2026-11-21T14:30:00+07:00",
+      "target_url": "https://fuwa.com.vn/nuoc-giat-fuwa/",
+      "anchor": "nước giặt fuwa",
+      "rel": "nofollow",
+      "word_count": null,
+      "angle": "Nước Giặt Fuwa — khung quyết định cuối cùng",
+      "qa_summary": "SCHEDULED_VERIFIED; authenticated GET readback verified; scheduled_at=2026-11-21T14:30:00+07:00",
+      "reviewer": "User-authorized",
+      "verified_at": "2026-11-16T11:07:30+07:00",
+      "draft_approval": "DA_DUYET",
+      "publish_approval": "DA_DUYET"
+    }
+  ]
+}

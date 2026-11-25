@@ -1,0 +1,19 @@
+{
+  "registry_version": "2026-11-16-live-readonly-1",
+  "site": "https://fuwa.com.vn",
+  "verification": "Authenticated GET /wp-json/wp/v2/posts?status=publish|future&context=edit",
+  "targets": [
+    {"post_code":"POST-001","focus_keyword":"eco enzyme fuwa3e","category":"Eco Enzyme","target_url":"https://fuwa.com.vn/eco-enzyme-fuwa3e-vai-tro-cong-thuc/","target_post_id":21280,"target_status":"publish","target_publish_at":"2026-11-09T17:29:05+07:00"},
+    {"post_code":"POST-002","focus_keyword":"fuwa3e là gì","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/fuwa3e-la-gi-xuat-xu-thuong-hieu/","target_post_id":21281,"target_status":"publish","target_publish_at":"2026-11-10T09:00:00+07:00"},
+    {"post_code":"POST-003","focus_keyword":"fuwa3e home care","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/fuwa3e-home-care-gom-nhung-gi/","target_post_id":21282,"target_status":"publish","target_publish_at":"2026-11-12T09:00:00+07:00"},
+    {"post_code":"POST-004","focus_keyword":"nước giặt fuwa","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/nuoc-giat-fuwa/","target_post_id":21283,"target_status":"publish","target_publish_at":"2026-11-14T09:00:00+07:00"},
+    {"post_code":"POST-005","focus_keyword":"fuwa3e có tốt không","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/fuwa3e-co-tot-khong/","target_post_id":21284,"target_status":"future","target_publish_at":"2026-11-17T09:00:00+07:00"},
+    {"post_code":"POST-006","focus_keyword":"fuwa3e khác gì","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/fuwa3e-khac-gi/","target_post_id":21285,"target_status":"future","target_publish_at":"2026-11-19T09:00:00+07:00"},
+    {"post_code":"POST-007","focus_keyword":"mua fuwa3e ở đâu","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/mua-fuwa3e-o-dau/","target_post_id":21286,"target_status":"future","target_publish_at":"2026-11-21T09:00:00+07:00"},
+    {"post_code":"POST-008","focus_keyword":"giá fuwa3e","category":"Sản Phẩm Tẩy Rửa","target_url":"https://fuwa.com.vn/gia-fuwa3e/","target_post_id":21287,"target_status":"future","target_publish_at":"2026-11-24T09:00:00+07:00"},
+    {"post_code":"POST-009","focus_keyword":"trạm refill fuwa3e","category":"Mô Hình Kinh Tế Tuần Hoàn","target_url":"https://fuwa.com.vn/tram-refill-fuwa3e/","target_post_id":21288,"target_status":"future","target_publish_at":"2026-11-26T09:00:00+07:00"},
+    {"post_code":"POST-010","focus_keyword":"chứng nhận fuwa3e","category":"Chứng Nhận An Toàn","target_url":"https://fuwa.com.vn/chung-nhan-fuwa3e/","target_post_id":21289,"target_status":"future","target_publish_at":"2026-11-28T09:00:00+07:00"},
+    {"post_code":"POST-011","focus_keyword":"fuwa3e thuần chay","category":"Chứng Nhận An Toàn","target_url":"https://fuwa.com.vn/fuwa3e-thuan-chay/","target_post_id":21290,"target_status":"future","target_publish_at":"2026-11-30T09:00:00+07:00"}
+  ],
+  "note": "This live Agent 2 registry supersedes stale 2026-11-14 IDs 21163-21169. The seven future targets were verified by authenticated GET and match the WordPress Admin schedule. No Agent 1 files were modified."
+}

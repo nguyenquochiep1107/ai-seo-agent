@@ -1,0 +1,37 @@
+{
+  "instance_id": "2026-11-wp-200:POST-009:148",
+  "campaign_id": "2026-11-wp-200",
+  "post_code": "POST-009",
+  "title": "Trạm Refill Fuwa3E — checklist trước khi chọn",
+  "body_file": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1000\\body.html",
+  "target_url": "https://fuwa.com.vn/tram-refill-fuwa3e/",
+  "anchor": "trạm refill fuwa3e",
+  "rel": "nofollow",
+  "slug": "tram-refill-fuwa3e-checklist-truoc-khi-chon-148",
+  "media_urls": [
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-3-03-nghien-cuu-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-005-h2-4-10-b2c-context-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-1-02-nguyen-lieu-1.jpg",
+    "https://fuwabiotech.wordpress.com/wp-content/uploads/2026/11/post-006-h2-2-01-vung-dua-1.jpg"
+  ],
+  "category_id": 524458593,
+  "category_name": "Kinh Tế Tuần Hoàn",
+  "featured_media_id": 2494,
+  "internal_link_url": "https://fuwabiotech.wordpress.com/2026/11/15/routine-lam-sach-theo-vat-lieu/",
+  "qa_status": "PASS",
+  "target_status": "future",
+  "schedule_at": "2026-11-27T10:00+07:00",
+  "qa_report": {
+    "visible_word_count": 1920,
+    "word_count_gate": "PASS",
+    "h2_count": 5,
+    "h3_count": 8,
+    "image_count": 4,
+    "target_link_count": 1,
+    "internal_link_count": 1,
+    "angle": "checklist trước khi chọn",
+    "image_diversity_check": "IMAGE_REUSE_ROTATION; four distinct media in package; Featured rotation checked against recent packages",
+    "category_readback_required": true,
+    "external_write_authorized": true
+  }
+}

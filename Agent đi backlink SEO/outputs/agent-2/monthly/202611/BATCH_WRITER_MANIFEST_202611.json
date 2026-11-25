@@ -1,0 +1,1141 @@
+{
+  "built": [
+    {
+      "instance_id": "2026-11-wp-200:POST-001:004",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1215\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:005",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1300\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:006",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1345\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:007",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1430\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:008",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1515\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:009",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1600\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:010",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1645\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:011",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1730\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:012",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1815\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:013",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1900\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:014",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261116T1945\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:015",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261117T1000\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:016",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261117T1045\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:017",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261117T1130\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:018",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261117T1215\\article_package.json",
+      "word_count": 1926,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-001:019",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-001\\20261117T1300\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:021",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1430\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:022",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1515\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:023",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1600\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:024",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1645\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:025",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1730\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:026",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1815\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:027",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261117T1900\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:028",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1000\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:029",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1045\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:030",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1130\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:031",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1215\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:032",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1300\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:033",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1345\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:034",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1430\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:035",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1515\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:036",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1600\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:037",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1645\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-002:038",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-002\\20261118T1730\\article_package.json",
+      "word_count": 1930,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:039",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261118T1815\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:040",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261118T1900\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:041",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1000\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:042",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1045\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:043",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1130\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:044",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1215\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:045",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1300\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:046",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1345\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:047",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1430\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:048",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1515\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:049",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1600\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:050",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1645\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:051",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1730\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:052",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1815\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:053",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261119T1900\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:054",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261120T1000\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:055",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261120T1045\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-003:056",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-003\\20261120T1130\\article_package.json",
+      "word_count": 1956,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:057",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1215\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:058",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1300\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:059",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1345\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:060",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1430\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:061",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1515\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:062",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1600\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:063",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1645\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:064",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1730\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:065",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1815\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:066",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1900\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:067",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261120T1945\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:068",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1000\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:069",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1045\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:070",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1130\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:071",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1215\\article_package.json",
+      "word_count": 1955,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:072",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1300\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:073",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1345\\article_package.json",
+      "word_count": 1927,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-004:074",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-004\\20261121T1430\\article_package.json",
+      "word_count": 1945,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:076",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261121T1600\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:077",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261121T1645\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:078",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261121T1730\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:079",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261121T1815\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:080",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261121T1900\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:081",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1000\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:082",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1045\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:083",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1130\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:084",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1215\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:085",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1300\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:086",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1345\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:087",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1430\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:088",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1515\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:089",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1600\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:090",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1645\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:091",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1730\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-005:092",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-005\\20261122T1815\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:094",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1000\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2503
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:095",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1045\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2510
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:096",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1130\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2518
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:097",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1215\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2525
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:098",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1300\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2483
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:099",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1345\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2490
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:100",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1430\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2498
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:101",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1515\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2505
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:102",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1600\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2513
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:103",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1645\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2520
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:104",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1730\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2478
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:105",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1815\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2485
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:106",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1900\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2493
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:107",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261123T1945\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2500
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:108",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261124T1000\\article_package.json",
+      "word_count": 1928,
+      "featured_media_id": 2508
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:109",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261124T1045\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2515
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-006:110",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-006\\20261124T1130\\article_package.json",
+      "word_count": 1938,
+      "featured_media_id": 2523
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:112",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1300\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:113",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1345\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:114",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1430\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:115",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1515\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:116",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1600\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:117",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1645\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:118",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1730\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:119",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1815\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:120",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261124T1900\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:121",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1000\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:122",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1045\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:123",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1130\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:124",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1215\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:125",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1300\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:126",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1345\\article_package.json",
+      "word_count": 1925,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:127",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1430\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-007:128",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-007\\20261125T1515\\article_package.json",
+      "word_count": 1935,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:130",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261125T1645\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2480
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:131",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261125T1730\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2488
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:132",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261125T1815\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2495
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:133",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261125T1900\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2503
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:134",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1000\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2510
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:135",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1045\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2518
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:136",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1130\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2525
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:137",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1215\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2483
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:138",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1300\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2490
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:139",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1345\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2498
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:140",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1430\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2505
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:141",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1515\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2513
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:142",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1600\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2520
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:143",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1645\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2478
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:144",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1730\\article_package.json",
+      "word_count": 1933,
+      "featured_media_id": 2485
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:145",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1815\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2493
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-008:146",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-008\\20261126T1900\\article_package.json",
+      "word_count": 1943,
+      "featured_media_id": 2500
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:148",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1000\\article_package.json",
+      "word_count": 1920,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:149",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1045\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:150",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1130\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:151",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1215\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:152",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1300\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:153",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1345\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:154",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1430\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:155",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1515\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:156",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1600\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:157",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1645\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:158",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1730\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:159",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1815\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:160",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261127T1900\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:161",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261128T1000\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2492
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:162",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261128T1045\\article_package.json",
+      "word_count": 1940,
+      "featured_media_id": 2499
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:163",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261128T1130\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2507
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-009:164",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-009\\20261128T1215\\article_package.json",
+      "word_count": 1950,
+      "featured_media_id": 2514
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:166",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1345\\article_package.json",
+      "word_count": 1924,
+      "featured_media_id": 2508
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:167",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1430\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2515
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:168",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1515\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2523
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:169",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1600\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2480
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:170",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1645\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2488
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:171",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1730\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2495
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:172",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1815\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2503
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:173",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261128T1900\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2510
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:174",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1000\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2518
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:175",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1045\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2525
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:176",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1130\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2483
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:177",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1215\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2490
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:178",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1300\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2498
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:179",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1345\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2505
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:180",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1430\\article_package.json",
+      "word_count": 1944,
+      "featured_media_id": 2513
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:181",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1515\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2520
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-010:182",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-010\\20261129T1600\\article_package.json",
+      "word_count": 1954,
+      "featured_media_id": 2478
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:184",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261129T1730\\article_package.json",
+      "word_count": 1953,
+      "featured_media_id": 2522
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:185",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261129T1815\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2479
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:186",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261129T1900\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2487
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:187",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1000\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2494
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:188",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1045\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2502
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:189",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1130\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2509
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:190",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1215\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2517
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:191",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1300\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2524
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:192",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1345\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2482
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:193",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1430\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2489
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:194",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1515\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2497
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:195",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1600\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2504
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:196",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1645\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2512
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:197",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1730\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2519
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:198",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1815\\article_package.json",
+      "word_count": 1936,
+      "featured_media_id": 2477
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:199",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1900\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2484
+    },
+    {
+      "instance_id": "2026-11-wp-200:POST-011:200",
+      "package": "outputs\\agent-2\\monthly\\202611\\packages\\POST-011\\20261130T1945\\article_package.json",
+      "word_count": 1946,
+      "featured_media_id": 2492
+    }
+  ],
+  "count": 189,
+  "writer": "Agent2 batch_writer.py",
+  "external_writes": false
+}
